@@ -7,9 +7,9 @@
   > 2.)To  determine if learning Minesweeper would help students to gain the cognitive asset of making inferences and hypothetical thinking.
   > 3.)To determine if learning Minesweeper would help students to be  better computer users.
 * MINEFIELD:-
-> *The minefield is a two dimensional array (an array of arrays) of integers that represents the space that the game is played in. We will be referring to individual elements of these arrays as squares in the minefield.
- *The minefield is a fixed size grid and has SIZE rows, and SIZE columns. SIZE is a #define'd constant.
- *  Both the rows and columns start at 0, not at 1.
+  > *The minefield is a two dimensional array (an array of arrays) of integers that represents the space that the game is played in. We will be referring to individual elements of these arrays as squares in the minefield.
+  > *The minefield is a fixed size grid and has SIZE rows, and SIZE columns. SIZE is a #define'd constant.
+  > *  Both the rows and columns start at 0, not at 1.
 *The top left corner of the grid is (0, 0) and the bottom right corner of the grid is (SIZE - 1, SIZE - 1). Note that we are using rows as the first coordinates.
 * STATES OF THE GAME:-
   >  1.)A revealed square.
