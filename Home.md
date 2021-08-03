@@ -4,7 +4,7 @@
 * IMPORTANCE OF THE GAME:-
   >1. It is designed and implemented to improve students' hypothetical thinking abilities by exploring the exploring the possibility that learning and 
        playing the computer game Minesweeper may inherently help to improve hypothetical thinking.
-  > 2.)To  determine if learning Minesweeper would help students to gain the cognitive asset of making inferences and hypothetical thinking.
+  >2. To  determine if learning Minesweeper would help students to gain the cognitive asset of making inferences and hypothetical thinking.
   > 3.)To determine if learning Minesweeper would help students to be  better computer users.
 * MINEFIELD:-
   > *The minefield is a two dimensional array (an array of arrays) of integers that represents the space that the game is played in. We will be referring to individual elements of these arrays as squares in the minefield.
