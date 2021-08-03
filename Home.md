@@ -1,8 +1,8 @@
-> 
+
 * AIM OF THE GAME:-
   > The aim of the game is to reveal every square in the minefield except for the one containing the mines.
 * IMPORTANCE OF THE GAME:-
-  > 1.)It is designed and implemented to improve students' hypothetical thinking abilities by exploring the exploring the possibility that learning and 
+  >#  1.)It is designed and implemented to improve students' hypothetical thinking abilities by exploring the exploring the possibility that learning and 
        playing the computer game Minesweeper may inherently help to improve hypothetical thinking.
   > 2.)To  determine if learning Minesweeper would help students to gain the cognitive asset of making inferences and hypothetical thinking.
   > 3.)To determine if learning Minesweeper would help students to be  better computer users.
